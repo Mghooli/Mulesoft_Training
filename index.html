@@ -1,0 +1,572 @@
+<!-- ================= index.html ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MuleSoft Training</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+  <p>© 2026 MuleSoft Training | <strong>iSteer Technologies</strong></p>
+  </header>
+
+<section class="front-page">
+<h1 id="typingText"></h1>
+<h4 class="hint">Tap on image</h4>
+
+
+<div class="logo-container" onclick="rotateLogo()">
+<img src="images/mule.jpg" alt="MuleSoft Logo" />
+</div>
+
+
+<button id="contentBtn" class="hidden">Content</button>
+</section>
+<!-- QUESTIONS SECTION -->
+<section id="questionsSection" class="questions hidden">
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="videos/code.mp4" type="video/mp4">
+  </video>
+
+  <h1 >MuleSoft Understanding</h1>
+<div class="question-box">
+  <h3>1) What is MuleSoft?</h3>
+  <span>Don’t know? 
+    <a href="#" onclick="toggleAnswer(event, 'a1')">See here</a>
+  </span>
+
+  <!-- HIDDEN ANSWER -->
+  <p id="a1" class="answer hidden">
+    MuleSoft is an integration platform that allows organizations to connect 
+    applications, data, and devices using APIs and integration flows.
+  </p>
+</div>
+
+
+<div class="question-box">
+  <h3>2) Why should I learn MuleSoft?</h3>
+  <span>
+    Confused?
+    <a href="#" onclick="toggleAnswer(event, 'a2')">Click here</a>
+  </span>
+
+  <!-- HIDDEN ANSWER -->
+  <p id="a2" class="answer hidden">
+    Learning MuleSoft helps you build scalable integrations, work with APIs,
+    and connect enterprise systems. It is widely used by large organizations
+    and offers strong career growth and demand in the integration space.
+  </p>
+</div>
+
+
+  <div class="question-box">
+  <h3>3) Where do we use MuleSoft?</h3>
+  <span>
+    Tap to know 
+    <a href="#" onclick="toggleAnswer(event, 'a3')">Tap here</a>
+  </span>
+
+  <!-- HIDDEN ANSWER -->
+  <p id="a3" class="answer hidden">
+    MuleSoft is used in enterprises to integrate applications, connect cloud and
+    on-premise systems, enable API-led connectivity, and support digital
+    transformation across banking, healthcare, retail, and telecom industries.
+  </p>
+</div>
+<div class="question-box">
+  <h3>4) Do you want to Learn More ?</h3>
+  <span>
+    Click to know 
+   <a href="#" onclick="openContentsPage(event)">Tap here</a>
+  </span>
+</div>
+</section>
+
+<!-- CONTENTS PAGE -->
+<!-- CONTENTS PAGE -->
+<section id="contentsPage" class="contents-page hidden">
+  <button class="back-btn" onclick="goBackToQuestions()">← Back</button>
+  <h1>📚 MuleSoft Contents</h1>
+  <div class="content-table">
+    <!-- HEADER -->
+    <div class="content-row header">
+      <div>ID</div>
+      <div>Session</div>
+      <div>Key Concepts</div>
+      <div>Assessment</div>
+    </div>
+<!-- ROW 1 -->
+<div class="content-row">
+  <div>Mule_001</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1bkpCyxxAGzfizsCxWFfsinQ-ryuX-Dl8/view?usp=drive_linkhttps://www.youtube.com/watch?v=hhQ0XJhJMM0')">
+      Watch
+    </button>
+  </div>
+
+  <div>Runtime Manager, API Manager, API Proxy</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess1')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess1" class="assessment-content hidden">
+  <h4>Assessment – Mule_001</h4>
+  <ul>
+    <li>RAML is build on top of YAML, explore both YAML and RAML.</li> 
+      </ul>
+</div>
+  <!-- ROW 2 -->
+<div class="content-row">
+  <div>Mule_002</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1x1zy3laTIVACplUdk55GqFMeD4KrcTaN/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>RAML Design, Publish API to Exchange</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess2')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess2" class="assessment-content hidden">
+  <h4>Assessment – Mule_002</h4>
+  <ul>
+    <li>Go through RAML design, create one basic API CRUD Operation RAML</li> 
+      </ul>
+</div>
+ 
+      <!-- ROW 3 -->
+     <div class="content-row">
+  <div>Mule_003</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1qmxL4h4MsWBGKllgVmb8tQUfRqngArFg/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Event Driven Architecture, Assessing attributes and sending Headers and Set payload.</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess3')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess3" class="assessment-content hidden">
+  <h4>Assessment – Mule_003</h4>
+  <ul>
+    <li>Explore more event driven architecture like HTTP Listerner, HTTP Request etc.. </li> 
+      </ul>
+</div>
+    
+
+    <!-- ROW 4 -->
+   <div class="content-row">
+  <div>Mule_004</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1TBDx8uZ_JY2WRK0Bi4jsChwgNVEqxB6K/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Datawaves basics, Transformation, Typeconversion of data.</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess4')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess4" class="assessment-content hidden">
+  <h4>Assessment – Mule_004</h4>
+  <ul>
+    <li>Explore more Datawaves syntax, Refer DOCS given by Mulesoft, see in home page for link. </li> 
+      </ul>
+</div>
+
+    <!-- ROW 5 -->
+    <div class="content-row">
+  <div>Mule_005</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1BlyLSecrEOO846A2sxqafL-a6YRB3OYf/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>JDBC Connector, DB setup and configuration in mulesoft</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess4')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess5" class="assessment-content hidden">
+  <h4>Assessment – Mule_005</h4>
+  <ul>
+    <li>Explore more Database Related Activities like insert, select, bulk insert etc. </li> 
+      </ul>
+</div>
+
+    <!-- ROW 6 -->
+    <div class="content-row">
+  <div>Mule_006</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1RQPFa4D3BQc33VDQcE0G3ps_JwLibj6p/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Exception Handling, types of exception handling.</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess6')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess6" class="assessment-content hidden">
+  <h4>Assessment – Mule_006</h4>
+  <ul>
+    <li>Add exception handling to all our previous projects.</li> 
+      </ul>
+</div>
+
+
+    <!-- ROW 7 -->
+    <div class="content-row">
+  <div>Mule_007</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/18sRVFxJHUg3skb5qbUdHsw6z48GMuoGE/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>DataWeave Advanced Concepts, Working with XML and Iteration, Advanced Array Operations: Flattening and Aggregation.</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess7')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess7" class="assessment-content hidden">
+  <h4>Assessment – Mule_007</h4>
+  <ul>
+    <li>Explore more about parallel for each and batch process, try to insert 10K recordes to DB and a time </li> 
+      </ul>
+</div>
+
+    <!-- ROW 8 -->
+   <div class="content-row">
+  <div>Mule_008</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1qIRAhfixl6t6uGy9E7M72hWGyJYeTxme/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Salesforce Connector Issues and HTTP Component Overview, Configuring HTTP Listener and Request</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess7')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess8" class="assessment-content hidden">
+  <h4>Assessment – Mule_008</h4>
+  <ul>
+    <li>Implementing Dynamic Configuration Loading and Troubleshooting, Reviewing Application Flow and Configuration</li> 
+      </ul>
+</div>
+    <!-- ROW 9 -->
+   <div class="content-row">
+  <div>Mule_009</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1nGZrzJAjN9oBvrIeuZI-ofpz3eatIgN7/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Application Deployment Issues and Port Configuration, Local and Deployment Environment Configuration</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess9')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess9" class="assessment-content hidden">
+  <h4>Assessment – Mule_009</h4>
+  <ul>
+    <li>Testing and Correcting Configuration Issues, Introduction to API Management and Security Policies </li> 
+      </ul>
+</div>
+
+    <!-- ROW 10 -->
+  <div class="content-row">
+  <div>Mule_010</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1zlb2BJ5sgsA0-OSiC9fuJXdwoMRo3muP/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Secure Properties and Object Store Implementation, Troubleshooting Jar File Download</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess10')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess10" class="assessment-content hidden">
+  <h4>Assessment – Mule_010</h4>
+  <ul>
+    <li>Configuring Secure Properties in Global Elements, Initial Application Setup and Performance Assessment </li> 
+      </ul>
+</div>
+
+ <!-- ROW 11 -->
+  <div class="content-row">
+  <div>Mule_011</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1Wq9bA_y_8dvHkuw7qPrde3SbRxw-kp-0/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Self-Signed Certificate Generation, Key Store File Creation and Application Configuration</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess10')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess11" class="assessment-content hidden">
+  <h4>Assessment – Mule_011</h4>
+  <ul>
+    <li>File Writing and Dynamic Path Configuration, Final Flow Review and Testing </li> 
+      </ul>
+</div>
+
+ <!-- ROW 12 -->
+  <div class="content-row">
+  <div>Mule_012</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1Bb283xvR377TZ-QzPEunw45cP5XwSJsq/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>RAML Creation and Publishing Process, API Kit and Flow Generation</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess12')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess12" class="assessment-content hidden">
+  <h4>Assessment – Mule_012</h4>
+  <ul>
+    <li>API First Approach and Mule Events, DataWeave Fundamentals and Functions </li> 
+      </ul>
+</div>
+
+ <!-- ROW 13 -->
+  <div class="content-row">
+  <div>Mule_013</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1x291cqsaB4Y0vjbaf9y-LkbH8pOUmJUe/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Secure Properties and Object Store Implementation, Project Setup and Configuration</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess10')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess13" class="assessment-content hidden">
+  <h4>Assessment – Mule_013</h4>
+  <ul>
+    <li>Application Startup and Error Resolution, Encrypting Sensitive Data </li> 
+      </ul>
+</div>
+
+ <!-- ROW 14 -->
+  <div class="content-row">
+  <div>Mule_014</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1AYyx_yuW-tkqlNhkPELxvHhCtllrJtYc/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Self-Signed Certificate Generation, Key Store File Creation and Application Configuration</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess12')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess14" class="assessment-content hidden">
+  <h4>Assessment – Mule_014</h4>
+  <ul>
+    <li>Application Setup and Security Validation, Enhancing Application with VM and File Connectors </li> 
+      </ul>
+</div>
+ <!-- ROW 15 -->
+  <div class="content-row">
+  <div>Mule_015</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1Wlbq-4-RjofFa6icTDVSFOm4SUEpdeA4/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>For Each and Parallel For Each Components, Batch Processing and Scatter-Gather</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess15')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess15" class="assessment-content hidden">
+  <h4>Assessment – Mule_015</h4>
+  <ul>
+    <li>Advanced DataWeave and Property Externalization, Encryption, Object Store, and HTTPS </li> 
+      </ul>
+</div>
+ <!-- ROW 16 -->
+  <div class="content-row">
+  <div>Mule_016</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1dK13TX23o2d1-ThjnrUrGf9zrl7HL7fY/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Flow Refinement and Testing, MUnit Test Setup and Strategy</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess16')">
+      View
+    </button>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess16" class="assessment-content hidden">
+  <h4>Assessment – Mule_016</h4>
+  <ul>
+    <li>Implementing Mark When and Setting Payload, MUnit Validation and Debugging </li> 
+      </ul>
+</div>
+ <!-- ROW 17 -->
+  <div class="content-row">
+  <div>Mule_017</div>
+  <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1RSvBV3ZaqXlWZKgMY33F4-kK5MWLsJpQ/view?usp=drive_link')">
+      Watch
+    </button>
+  </div>
+
+  <div>Test Execution and Implementation, MUnit Validation and Debugging</div>
+  <div>
+    <button class="assess-btn"
+      onclick="toggleAssessment('assess17')">
+      View
+    </button>
+  </div>
+
+</div>
+
+<!-- ASSESSMENT CONTENT (HIDDEN) -->
+<div id="assess17" class="assessment-content hidden">
+  <h4>Assessment – Mule_017</h4>
+  <ul>
+    <li>Conclusion of MuleSoft Training and Assessment.</li> 
+      </ul>
+</div>
+ <div>
+    <button class="watch-btn"
+      onclick="openVideo('https://drive.google.com/file/d/1IAOh8BxufEUfXlcpzD1FV54h7HE-h_PC/view?usp=drive-dynamite&ts=697098b4')">
+      Note
+    </button>
+  </div>
+</div>
+
+</section>
+
+<footer class="site-footer">
+  <p>© 2026 MuleSoft Training | Created by <strong>Maharudrappa Hooli</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
